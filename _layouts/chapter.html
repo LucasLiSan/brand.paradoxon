@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17151D"><title>{{ page.title | default: 'Manual' | escape }} · Paradoxon</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="{{ '/styles.css' | relative_url }}"><link rel="icon" href="{{ '/assets/symbols/paradoxon.svg' | relative_url }}" type="image/svg+xml"></head>
+<body><a class="skip" href="#content">Pular para o conteúdo</a><header class="topbar"><a class="brand" href="{{ '/' | relative_url }}">PARADOXON<span class="tiny">00_PXN / BRAND SYSTEM</span></a><a class="official-site" href="https://lucaslisan.github.io/paradoxon/">Site oficial ↗</a></header>
+<main class="chapter-layout" id="content"><aside class="chapter-sidebar"><a class="secondary" href="{{ '/' | relative_url }}#manual">← Voltar ao manual</a><nav aria-label="Capítulos"><a href="{{ '/docs/README.html' | relative_url }}"{% if page.url == '/docs/README.html' %} aria-current="page"{% endif %}>00 · Genesis</a>
+<a href="{{ '/docs/01-architecture.html' | relative_url }}"{% if page.url == '/docs/01-architecture.html' %} aria-current="page"{% endif %}>01 · Architecture</a>
+<a href="{{ '/docs/02-symbols.html' | relative_url }}"{% if page.url == '/docs/02-symbols.html' %} aria-current="page"{% endif %}>02 · Symbols</a>
+<a href="{{ '/docs/03-chromatics.html' | relative_url }}"{% if page.url == '/docs/03-chromatics.html' %} aria-current="page"{% endif %}>03 · Chromatics</a>
+<a href="{{ '/docs/04-typography.html' | relative_url }}"{% if page.url == '/docs/04-typography.html' %} aria-current="page"{% endif %}>04 · Typography</a>
+<a href="{{ '/docs/05-aesthetics.html' | relative_url }}"{% if page.url == '/docs/05-aesthetics.html' %} aria-current="page"{% endif %}>05 · Aesthetics</a>
+<a href="{{ '/docs/06-motion.html' | relative_url }}"{% if page.url == '/docs/06-motion.html' %} aria-current="page"{% endif %}>06 · Motion</a>
+<a href="{{ '/docs/07-interfaces.html' | relative_url }}"{% if page.url == '/docs/07-interfaces.html' %} aria-current="page"{% endif %}>07 · Interfaces</a>
+<a href="{{ '/docs/08-applications.html' | relative_url }}"{% if page.url == '/docs/08-applications.html' %} aria-current="page"{% endif %}>08 · Applications</a>
+<a href="{{ '/docs/09-governance.html' | relative_url }}"{% if page.url == '/docs/09-governance.html' %} aria-current="page"{% endif %}>09 · Governance</a></nav></aside><article class="chapter-content">{{ content | replace: '.md"', '.html"' | replace: 'href="../assets/symbols/"', 'href="../index.html#symbols"' | replace: 'href="../CHANGELOG.html"', 'href="https://github.com/LucasLiSan/brand.paradoxon/blob/main/CHANGELOG.md"' }}<a class="secondary" href="{{ '/' | relative_url }}#manual">← Todos os capítulos</a></article></main>
+<footer><div><strong>PARADOXON</strong><p>A perfeição encerra. A criação continua.</p></div><div><a href="https://lucaslisan.github.io/paradoxon/">SITE OFICIAL ↗</a><a href="https://github.com/LucasLiSan/brand.paradoxon">SOURCE ON GITHUB ↗</a></div></footer></body></html>
