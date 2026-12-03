@@ -1,3 +1,7 @@
+---
+layout: chapter
+permalink: /docs/01-architecture.html
+---
 # 01 — Architecture
 
 Três camadas: empresa, setor técnico e produto/especialidade. As identidades visíveis coexistem com códigos estáveis.

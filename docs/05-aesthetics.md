@@ -1,3 +1,7 @@
+---
+layout: chapter
+permalink: /docs/05-aesthetics.html
+---
 # 05 — Aesthetics
 
 **Nostalgia tecnológica × Contraste neoclássico.**

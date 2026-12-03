@@ -1,3 +1,7 @@
+---
+layout: chapter
+permalink: /docs/README.html
+---
 # 00 — Genesis
 
 **PARADOXON / BRAND SYSTEM / 0.1.0**

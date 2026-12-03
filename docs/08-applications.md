@@ -1,3 +1,7 @@
+---
+layout: chapter
+permalink: /docs/08-applications.html
+---
 # 08 — Applications
 
 **README técnico:** banner acessível, setor, nome, problema resolvido, estado real, stack, instalação, screenshots autênticos e próximos passos.
