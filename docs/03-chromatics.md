@@ -1,3 +1,7 @@
+---
+layout: chapter
+permalink: /docs/03-chromatics.html
+---
 # 03 — Chromatics
 
 ## Paleta institucional
