@@ -1,3 +1,7 @@
+---
+layout: chapter
+permalink: /docs/09-governance.html
+---
 # 09 — Governance
 
 Fluxo de mudanças: branch → pull request → revisão → merge → Pages. `main` representa decisões aprovadas; primeira release estável somente após revisão de identidade e acessibilidade.
