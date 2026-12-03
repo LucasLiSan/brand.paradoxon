@@ -1,0 +1,10 @@
+:root {
+  --pxn-graphite:#17151d; --pxn-violet:#392a4d; --pxn-magenta:#b13c82;
+  --pxn-mineral:#b6a7a0; --pxn-ivory:#d9d0bf;
+  --pxn-logos:#9c7db8; --pxn-morph:#ba8270; --pxn-oraculo:#c489b9;
+  --pxn-aether:#8c9fc9; --pxn-aeon:#9c7db8; --pxn-atlas:#869b9f;
+  --pxn-ouro:#c5a575; --pxn-vesper:#967080;
+  --pxn-display:"Cormorant Garamond",Georgia,serif;
+  --pxn-body:Manrope,system-ui,Arial,sans-serif;
+  --pxn-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
