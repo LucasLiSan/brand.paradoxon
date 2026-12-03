@@ -1,3 +1,7 @@
+---
+layout: chapter
+permalink: /docs/06-motion.html
+---
 # 06 — Motion
 
 Linhas convergentes, órbitas alinhadas e círculos incompletos são a gramática de movimento da Paradoxon. Evitar flashes, transições intermináveis e delays artificiais.
