@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0",
+  "institutional": {
+    "graphite": "#17151D",
+    "violet": "#392A4D",
+    "magenta": "#B13C82",
+    "mineral": "#B6A7A0",
+    "ivory": "#D9D0BF"
+  },
+  "identities": {
+    "logos": "#9C7DB8",
+    "morph": "#BA8270",
+    "oraculo": "#C489B9",
+    "aether": "#8C9FC9",
+    "aeon": "#9C7DB8",
+    "atlas": "#869B9F",
+    "ouro": "#C5A575",
+    "vesper": "#967080"
+  }
+}
