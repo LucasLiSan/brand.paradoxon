@@ -1,3 +1,7 @@
+---
+layout: chapter
+permalink: /docs/04-typography.html
+---
 # 04 — Typography
 
 - **Cormorant Garamond** — editorial, títulos, expressão neoclássica. Fallback: Georgia.
