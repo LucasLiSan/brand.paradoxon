@@ -1,3 +1,7 @@
+---
+layout: chapter
+permalink: /docs/02-symbols.html
+---
 # 02 — Symbols
 
 Os pictogramas em [assets/symbols](../assets/symbols/) são **estudos originais da versão 0.1.0**.
